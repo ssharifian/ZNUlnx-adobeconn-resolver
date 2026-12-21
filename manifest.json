@@ -1,5 +1,5 @@
 {
-  "description": "Resolve adobe connect webview in linux system for using in University of Zanjan domain",
+  "description": "Resolving Adobe Connect display issues within a web environment (WebView) on the Linux operating system for use in an educational context.",
   "manifest_version": 2,
   "name": "ZNUlnx-adobeconn-resolver",
   "version": "1.2",
