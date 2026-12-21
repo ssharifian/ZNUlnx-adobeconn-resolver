@@ -10,7 +10,7 @@
 
   "content_scripts": [
     {
-      "matches": ["*://*.znu.ac.ir/system/get-player?urlPath*"],
+      "matches": ["*://*.znu.ac.ir/system/get-player?urlPath*", "*://*.shirazu.ac.ir/system/get-player?urlPath*"],
       "js": ["redirect.js"]
     }
   ]
